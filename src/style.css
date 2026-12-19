@@ -66,6 +66,7 @@ main:focus { outline: none; }
 .icon-button:hover { color: var(--accent); border-color: var(--accent); }
 .language { font: 600 .72rem var(--mono); padding: 0 .58rem; }
 .menu-button { display: none; }
+.mode-exit { color: var(--accent); border-color: var(--accent); }
 .progress { height: 2px; position: absolute; bottom: -1px; inset-inline: 0; background: linear-gradient(90deg, var(--accent), var(--blue)); transform: scaleX(0); transform-origin: left center; pointer-events: none; }
 .hero { position: relative; isolation: isolate; overflow: clip; border-bottom: 1px solid var(--border-soft); background: radial-gradient(ellipse at 82% 20%, var(--accent-bg), transparent 49%); }
 .hero::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(440px at var(--glow-x, 80%) var(--glow-y, 45%), var(--accent-bg), transparent), linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: auto, 44px 44px, 44px 44px; mask-image: linear-gradient(to right, transparent, #000 45%); }
@@ -188,7 +189,7 @@ h3 { font-weight: 650; font-size: 1.15rem; letter-spacing: -.025em; }
 .languages { display: flex; align-items: center; gap: .55rem; font-size: .86rem; }
 .lab-card > p { color: var(--muted); font-size: .84rem; }
 .stages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; gap: .5rem; margin: 1rem 0; }
-.stages li { display: flex; align-items: center; gap: .5rem; padding: .66rem; border: 1px solid var(--stroke); border-radius: 7px; color: var(--muted); font: .73rem var(--mono); background: var(--surface-deep); }
+.stages li { min-width: 0; overflow-wrap: anywhere; display: flex; align-items: center; gap: .5rem; padding: .66rem; border: 1px solid var(--stroke); border-radius: 7px; color: var(--muted); font: .73rem var(--mono); background: var(--surface-deep); }
 .stages li[data-state='done'] { color: var(--green); }
 .stages li[data-state='running'] { color: var(--blue); }
 .stages li[data-state='running'] svg { animation: spin 1s linear infinite; }

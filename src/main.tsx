@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useRef, useState } from 'react'
+import { StrictMode, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowUp, Code2, Globe2, Menu, Moon, Sun, Trophy, X } from 'lucide-react'
 import { LazyMotion, MotionConfig } from 'motion/react'
@@ -32,6 +32,11 @@ function App() {
     savePreference('language', language)
     savePreference('theme', theme)
   }, [language, theme, mode, copy.meta])
+
+  useLayoutEffect(() => {
+    const target = document.getElementById(window.location.hash.slice(1))
+    target?.scrollIntoView({ behavior: 'instant' })
+  }, [])
 
   useEffect(() => {
     let frame = 0
@@ -109,6 +114,8 @@ function App() {
           {sections.map((id, index) => <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined} onClick={() => setMenu(false)}>{copy.nav[index]}</a>)}
         </nav>
         <div className="header-actions">
+          {mode && <button className="icon-button mode-exit" type="button" onClick={() => setMode('')}
+            aria-label={`${copy.ui.exitMode} · ${copy.lab[mode]}`} title={`${copy.ui.exitMode} · ${copy.lab[mode]}`}><X size={17} /></button>}
           <button type="button" className="icon-button language" aria-label={`${language === 'es' ? 'EN' : 'ES'} · ${copy.ui.language}`} onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}><Globe2 size={16} />{language === 'es' ? 'EN' : 'ES'}</button>
           <button type="button" className="icon-button" aria-label={copy.ui.theme} title={copy.ui.theme} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
             {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
@@ -129,7 +136,6 @@ function App() {
     <footer><div className="shell footer-inner"><span>{name}</span><a href="#inicio">{copy.ui.top}<ArrowUp size={16} /></a></div></footer>
     <div className="floating" aria-live="polite">
       {notice !== null && <span className="toast"><Trophy size={18} />{copy.ui.achievements[notice]}</span>}
-      {mode && <button className="button secondary" type="button" onClick={() => setMode('')}><X size={17} />{copy.ui.exitMode} · {copy.lab[mode]}</button>}
     </div>
   </LazyMotion></MotionConfig>
 }

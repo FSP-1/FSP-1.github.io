@@ -10,6 +10,7 @@ test('language, theme, navigation and CV persist without horizontal overflow', a
   if (await menu.isVisible()) await menu.click()
   await page.getByRole('navigation').getByRole('link', { name: 'Education' }).click()
   await expect(page).toHaveURL(/#formacion$/)
+  await expect(page.getByRole('heading', { name: 'Education', exact: true })).toBeInViewport()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
