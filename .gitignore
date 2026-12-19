@@ -1,5 +1,10 @@
-_site
-.sass-cache
-.jekyll-cache
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+_site/
+.sass-cache/
+.jekyll-cache/
 .jekyll-metadata
-vendor
+vendor/

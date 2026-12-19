@@ -1,70 +1,22 @@
----
-layout: null
----
 <!doctype html>
-<html lang="es">
+<html lang="es" data-theme="dark">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="{{ site.description }}">
-    <title>{{ site.title }}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d1117" />
+    <title>Franco Sergio Pereyra | Software Engineer</title>
+    <meta name="description" content="Portafolio de Franco Sergio Pereyra. Ingeniería de software, infraestructura, DevOps e inteligencia artificial local." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Franco Sergio Pereyra | Software Engineer" />
+    <meta property="og:description" content="Ingeniería de software, infraestructura, DevOps e inteligencia artificial local." />
+    <meta property="og:url" content="https://fsp-1.github.io/" />
+    <meta property="og:image" content="https://fsp-1.github.io/images/franco.webp" />
+    <link rel="canonical" href="https://fsp-1.github.io/" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Inicio"><span class="brand-mark">FSP</span><span>Franco Sergio Pereyra</span></a>
-      <nav aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a class="nav-cta" href="#contacto">Hablemos <span>↗</span></a></nav>
-    </header>
-    <main>
-      <section class="hero section-shell">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="pulse"></span> Disponible para nuevos desafíos</p>
-          <h1>Conecto personas,<br><em>sistemas</em> y soluciones.</h1>
-          <p class="hero-intro">Infraestructura, automatización y desarrollo: de la configuración del sistema al despliegue de la solución.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#contacto">Contactarme <span>↗</span></a><a class="button button-ghost" href="#proyectos">Ver proyectos <span>↓</span></a></div>
-        </div>
-        <div class="hero-aside"><div class="portrait"><img src="{{ '/assets/profile.png' | relative_url }}" alt="Franco Sergio Pereyra"><div class="portrait-overlay"></div><span class="portrait-caption">INGENIERO<br>INFORMÁTICO</span></div><div class="hero-note"><span>01</span><p>De la infraestructura<br>al impacto.</p></div></div>
-      </section>
-
-      <section id="sobre-mi" class="about section-shell split-section">
-        <p class="section-index">01 / PERFIL</p>
-        <div class="section-content"><h2>Ingeniería Informática con una base sólida en sistemas.</h2><p>Soy Ingeniero Informático y Técnico Superior en Administración de Sistemas Informáticos en Red. Combino desarrollo de aplicaciones con administración de infraestructura para entender el ciclo completo de una solución.</p><p>Me interesa construir entornos seguros, automatizables y fáciles de mantener, con especial atención a la documentación y a la calidad técnica.</p></div>
-      </section>
-
-      <section id="experiencia" class="experience section-shell split-section">
-        <p class="section-index">02 / EXPERIENCIA</p>
-        <div class="section-content"><h2>Experiencia práctica en sistemas e infraestructura.</h2><div class="timeline">
-          <div class="timeline-item"><span>MEDGAZ</span><div><h3>Prácticas curriculares · abril–junio 2026</h3><p>Trabajo con infraestructura local de inteligencia artificial, virtualización con Proxmox y servicios de inferencia con vLLM, contribuyendo a entornos técnicos fiables y operativos.</p><div class="experience-tags"><span>IA local</span><span>vLLM</span><span>Proxmox</span><span>Linux</span></div></div></div>
-          <div class="timeline-item"><span>BCC EUROVIA</span><div><h3>Prácticas curriculares · 28 marzo–15 junio 2022</h3><p>Experiencia práctica con entornos Linux, automatización mediante Ansible y tareas de despliegue y mantenimiento de infraestructura.</p><div class="experience-tags"><span>Linux</span><span>Ansible</span><span>Automatización</span><span>Despliegues</span></div></div></div>
-        </div></div>
-      </section>
-
-      <section id="proyectos" class="projects section-shell">
-        <div class="section-heading"><p class="section-index">03 / PROYECTOS</p><h2>Proyectos destacados</h2></div>
-        <div class="project-list">
-          <article class="project-card"><div class="project-meta"><span>01</span><span>PROYECTO ASIR</span></div><div class="project-main"><h3>Automatización de infraestructura y despliegue web</h3><p>Infraestructura completa en AWS automatizada con Ansible: EC2, seguridad, Docker, Apache, Nginx, MySQL y monitorización con Nagios y Netdata.</p><div class="tech-list"><span>Ansible</span><span>AWS EC2</span><span>Linux</span><span>Docker</span><span>Nginx</span><span>MySQL</span></div></div><a class="project-link" href="https://github.com/FSP-1/Infraestructura_FSP.git" target="_blank" rel="noreferrer">Ver repositorio <span>↗</span></a></article>
-          <article class="project-card"><div class="project-meta"><span>02</span><span>APLICACIÓN MÓVIL</span></div><div class="project-main"><h3>AlmeríaRuta</h3><p>Aplicación de transporte urbano con Flutter y Dart, arquitectura MVVM, backend Flask, APIs REST, GTFS, geolocalización y despliegue Linux.</p><div class="tech-list"><span>Flutter</span><span>Dart</span><span>Python</span><span>Flask</span><span>REST</span><span>MySQL</span></div></div><a class="project-link" href="https://github.com/FSP-1/AlmeriaRuta.git" target="_blank" rel="noreferrer">Ver repositorio <span>↗</span></a></article>
-          <article class="project-card"><div class="project-meta"><span>03</span><span>TFG · INGENIERÍA</span></div><div class="project-main"><h3>Plataforma de autodiagnóstico de vehículos</h3><p>Plataforma web para gestionar averías, piezas, costes y el estado de las reparaciones, desarrollada con una API REST y frontend web.</p><div class="tech-list"><span>Java</span><span>Spring Boot</span><span>Angular</span><span>TypeScript</span><span>REST API</span><span>MySQL</span></div></div><a class="project-link" href="https://github.com/ualfsp323/autodiagnostico26.git" target="_blank" rel="noreferrer">Ver repositorio <span>↗</span></a></article>
-        </div>
-      </section>
-
-      <section id="especialidades" class="expertise section-shell">
-        <div class="section-heading"><p class="section-index">04 / ESPECIALIDADES</p><h2>Áreas técnicas</h2></div>
-        <div class="skill-grid"><article class="skill-card"><span class="skill-number">01</span><h3>Sistemas &<br>infraestructura</h3><p>Linux, Windows Server, redes, virtualización, almacenamiento y servicios de infraestructura.</p></article><article class="skill-card"><span class="skill-number">02</span><h3>Automatización<br>& DevOps</h3><p>Ansible, Docker, Docker Compose, despliegues reproducibles y monitorización.</p></article><article class="skill-card"><span class="skill-number">03</span><h3>Desarrollo<br>de aplicaciones</h3><p>Angular, React, Spring Boot, Python, APIs REST, bases de datos y Git.</p></article></div>
-      </section>
-
-      <section id="servicios" class="services section-shell">
-        <div class="section-heading"><p class="section-index">05 / SERVICIOS</p><h2>Soluciones para tu próximo proyecto.</h2></div><p class="services-intro">Puedo ayudarte a crear, desplegar y mantener soluciones web e infraestructuras fiables, desde el desarrollo hasta la administración del sistema.</p>
-        <div class="service-grid"><article class="service-card"><span class="service-number">01</span><h3>Desarrollo web<br>full stack</h3><p>Aplicaciones con Angular o React en el frontend y Spring Boot en el backend, conectadas mediante APIs REST.</p><div class="service-tags"><span>Angular</span><span>React</span><span>Spring Boot</span><span>REST</span></div></article><article class="service-card"><span class="service-number">02</span><h3>Docker, seguridad<br>y calidad</h3><p>Contenedorización y despliegues reproducibles con Docker, aplicando buenas prácticas de seguridad y criterios de calidad de la familia ISO/IEC 25000.</p><div class="service-tags"><span>Docker</span><span>Hardening</span><span>ISO/IEC 25000</span></div></article><article class="service-card"><span class="service-number">03</span><h3>Despliegue web<br>y servidores</h3><p>Configuración de Nginx o Apache, HTTPS, dominios, proxy inverso y puesta en producción.</p><div class="service-tags"><span>Nginx</span><span>Apache</span><span>HTTPS</span></div></article><article class="service-card"><span class="service-number">04</span><h3>Sistemas, redes<br>y cloud</h3><p>Instalación y configuración de Windows o Linux, máquinas virtuales y recursos cloud en AWS y Azure.</p><div class="service-tags"><span>Windows</span><span>Linux</span><span>AWS</span><span>Azure</span></div></article><article class="service-card"><span class="service-number">05</span><h3>Servicios de<br>infraestructura</h3><p>Creación y administración de servicios DNS, HTTP, FTP y otros componentes esenciales.</p><div class="service-tags"><span>DNS</span><span>HTTP</span><span>FTP</span></div></article><article class="service-card service-card-highlight"><span class="service-number">06</span><h3>Diagnóstico y<br>mantenimiento</h3><p>Resolución de incidencias, optimización y documentación para sistemas más estables y fáciles de mantener.</p><a class="service-link" href="#contacto">Consultar servicio <span>↗</span></a></article></div>
-      </section>
-
-      <section id="formacion" class="journey section-shell split-section"><p class="section-index">06 / FORMACIÓN</p><div class="section-content"><h2>Formación que conecta software y sistemas.</h2><div class="timeline"><div class="timeline-item"><span>GRADO</span><div><h3>Ingeniería Informática</h3><p>Universidad de Almería</p></div></div><div class="timeline-item"><span>FP SUPERIOR</span><div><h3>Administración de Sistemas Informáticos en Red</h3><p>ASIR · Sistemas, redes, servicios y virtualización</p></div></div></div></div></section>
-
-      <section id="contacto" class="contact section-shell"><p class="section-index">07 / CONTACTO</p><div class="contact-content"><p class="eyebrow">¿Tienes un desafío en mente?</p><h2>Hagamos que<br><em>funcione.</em></h2><div class="contact-details"><a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }} <span>↗</span></a><a class="contact-phone" href="tel:+34635159254">+34 635 15 92 54 <span>↗</span></a></div><div class="contact-links"><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="download-links"><p>Documentación profesional</p><a href="{{ '/assets/documents/Franco-Sergio-Pereyra-CV.pdf' | relative_url }}" download>Descargar currículum <span>↓</span></a><a href="{{ '/assets/documents/Franco-Sergio-Pereyra-Carta-de-presentacion.pdf' | relative_url }}" download>Descargar carta de presentación <span>↓</span></a></div></div></section>
-    </main>
-    <footer class="site-footer section-shell"><span>© {{ 'now' | date: '%Y' }} Franco Sergio Pereyra</span><span>Portfolio personal</span><a href="#">Volver arriba ↑</a></footer>
+    <div id="root"></div>
+    <noscript>Activa JavaScript para explorar el portafolio. / Enable JavaScript to explore the portfolio.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

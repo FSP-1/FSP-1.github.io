@@ -1,0 +1,260 @@
+{
+  "meta": "Franco Sergio Pereyra’s portfolio. Software engineering, infrastructure, DevOps and on-premises AI.",
+  "nav": [
+    "Home",
+    "About",
+    "Experience",
+    "Projects",
+    "Stack",
+    "Education",
+    "Lab",
+    "Contact"
+  ],
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "theme": "Change theme",
+    "language": "Cambiar a español",
+    "cv": "Download CV",
+    "explore": "Explore projects",
+    "details": "View project",
+    "close": "Close",
+    "code": "Repository",
+    "all": "All",
+    "technology": "Technology",
+    "empty": "No projects match these filters.",
+    "problem": "Problem",
+    "design": "Design decisions",
+    "result": "Results",
+    "related": "Related work",
+    "noRelated": "No related projects or experience in this portfolio.",
+    "exitMode": "Exit mode",
+    "copy": "Copy",
+    "copied": "Email copied",
+    "copyError": "Select and copy the email address.",
+    "top": "Back to top",
+    "location": "Almería, Spain",
+    "work": "Professional experience",
+    "project": "Project",
+    "school": "Education",
+    "structure": "Architecture",
+    "selectNode": "Select a component to see how it works.",
+    "featured": "Featured project",
+    "links": "Professional links",
+    "grade": "Final grade",
+    "achievements": [
+      "You explored the projects",
+      "You visited the lab",
+      "You found the secrets"
+    ]
+  },
+  "hero": {
+    "role": "Software Engineer",
+    "description": "I develop software and automate the infrastructure that keeps it running. My work spans applications, cloud systems and on-premises AI.",
+    "specialties": [
+      "Software Engineering",
+      "Infrastructure",
+      "DevOps & Automation",
+      "Artificial Intelligence"
+    ],
+    "diagram": "Specialties",
+    "nodes": [
+      "Software",
+      "Infrastructure",
+      "DevOps",
+      "Local AI"
+    ],
+    "caption": "From code to production"
+  },
+  "about": {
+    "title": "About me",
+    "body": "I hold a degree in Computer Science and a Higher Technician qualification in Network Systems Administration (ASIR). I combine application development with systems administration, virtualisation and deployment automation.",
+    "extra": "I’m interested in building reliable, reproducible systems, from REST APIs to infrastructure for serving language models on premises.",
+    "areas": [
+      "Software development",
+      "Systems and infrastructure",
+      "Automation and local AI"
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "From systems administration to AI infrastructure.",
+    "items": [
+      {
+        "title": "MEDGAZ S.A.",
+        "role": "Intern · External IT department",
+        "date": "Apr – Jun 2026",
+        "summary": "On-premises AI infrastructure and enterprise virtualisation.",
+        "details": [
+          "Moved inference from CPU-based llama.cpp to GPU-accelerated vLLM with AWQ-Marlin quantisation.",
+          "Expanded the Proxmox VE cluster with a physical server and Linux VMs. Configured NVIDIA RTX 5080 GPU passthrough using IOMMU.",
+          "Integrated Microsoft 365 with local models through Microsoft Graph, Entra ID, MCP and Open WebUI for authenticated email retrieval and drafting."
+        ]
+      },
+      {
+        "title": "BCC Eurovia PITA",
+        "role": "Intern · UNIX department",
+        "date": "Mar – Jun 2022",
+        "summary": "Linux systems administration and Ansible automation.",
+        "details": [
+          "Supported physical and virtual servers and contributed to repeatable Ansible deployments.",
+          "Performed maintenance and assisted with authentication token management."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Engineering projects",
+    "subtitle": "Applications, infrastructure and architectural decisions.",
+    "categories": [
+      "Full Stack",
+      "Infrastructure / DevOps",
+      "DevSecOps",
+      "Mobile"
+    ],
+    "items": [
+      {
+        "title": "AlmeríaRuta",
+        "summary": "Public transport and urban route planning for Almería.",
+        "problem": "Find useful itineraries when a journey needs multiple routes and transfers.",
+        "design": "Flutter client using MVVM, a Flask REST API and MySQL. The planner supports transfers and uses in-memory caching. Nginx serves the backend via HTTPS.",
+        "status": "Bachelor’s final project · 2026",
+        "result": "Load tests with more than 10,000 requests and quality criteria based on ISO/IEC 25010."
+      },
+      {
+        "title": "AWS Automated Infrastructure",
+        "summary": "Reproducible server and service provisioning with Ansible.",
+        "problem": "Reduce manual configuration and reproduce a distributed web deployment.",
+        "design": "Playbooks provision EC2, networks, security groups and services. Nginx balances traffic across two Apache servers with MySQL and Nagios monitoring.",
+        "status": "ASIR final project · 2022",
+        "result": "Centralised configuration management and repeatable deployments."
+      },
+      {
+        "title": "Secure-it Platform",
+        "summary": "An IT management web platform with application security practices and CI/CD.",
+        "problem": "Integrate IT management with application security practices.",
+        "design": "React client, Spring Boot API, MySQL persistence and deployment with Docker and Nginx. The repository documents OWASP-based practices.",
+        "status": "Source available"
+      },
+      {
+        "title": "Daymark",
+        "summary": "A personal organiser for Android with notes, routines and focus sessions.",
+        "problem": "Bring daily planning and personal journalling together in an app that works offline.",
+        "design": "Flutter and Dart with MVVM and local SQLite persistence. It includes notes, a calendar, journal, routines and a focus timer.",
+        "status": "Source available"
+      },
+      {
+        "title": "OnlyTwo",
+        "summary": "A private space for couples with direct device-to-device communication.",
+        "problem": "Share messages and memories on Android without requiring cloud accounts.",
+        "design": "Flutter app with local storage and incremental synchronisation between devices over Bluetooth or Wi-Fi Direct.",
+        "status": "In development"
+      },
+      {
+        "title": "Gizmolandia",
+        "summary": "A gaming lobby with profiles, chat rooms and a coding playground.",
+        "problem": "Bring games, social interaction and code experimentation into one space.",
+        "design": "Angular frontend, Spring Boot REST API and MySQL. It uses WebSocket for real-time interactions and a sandboxed iframe for code previews.",
+        "status": "Source available"
+      }
+    ],
+    "architecture": [
+      [
+        "Load balancer",
+        "Distributes requests between two Apache web servers."
+      ],
+      [
+        "Web servers",
+        "Two instances serve pages behind Nginx and access MySQL."
+      ],
+      [
+        "Database",
+        "Provides centralised data storage for the web servers."
+      ],
+      [
+        "Automation",
+        "Provisions infrastructure and configures services using playbooks."
+      ],
+      [
+        "Monitoring",
+        "Monitors the availability of servers and services."
+      ]
+    ]
+  },
+  "skills": {
+    "title": "Technical stack",
+    "subtitle": "Select a technology to see where I’ve used it.",
+    "groups": [
+      "Frontend",
+      "Backend",
+      "Mobile",
+      "Infrastructure",
+      "DevOps",
+      "Databases",
+      "On-premises AI",
+      "Quality and security"
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "title": "Bachelor’s Degree in Computer Science",
+        "place": "University of Almería",
+        "date": "2022 – 2026",
+        "summary": "Software engineering, networks, operating systems and computer architecture."
+      },
+      {
+        "title": "Higher Technician in Network Systems Administration",
+        "place": "IES Celia Viñas",
+        "date": "2020 – 2022",
+        "summary": "Systems administration, networks, databases and high availability."
+      }
+    ],
+    "languages": "Native Spanish · English B1 (Cambridge)"
+  },
+  "lab": {
+    "title": "Interactive lab",
+    "subtitle": "Experiment with a CI/CD pipeline and explore the portfolio from a virtual terminal.",
+    "pipe": "CI/CD Pipeline",
+    "simulate": "Browser simulation",
+    "start": "Run pipeline",
+    "running": "Pipeline running",
+    "done": "Pipeline completed",
+    "ready": "Pipeline ready",
+    "stages": [
+      "Build",
+      "Test",
+      "Quality gate",
+      "Deploy"
+    ],
+    "terminal": "Virtual terminal",
+    "prompt": "Enter a command",
+    "welcome": "Type help to see the available commands.",
+    "run": "Run",
+    "unknown": "Unknown command. Try help.",
+    "sudo": "Permission denied. Even with coffee.",
+    "secret": "You found the secrets. Try the Konami code or click the logo five times.",
+    "party": "Party Mode",
+    "retro": "Retro Mode",
+    "commands": [
+      "List commands",
+      "Profile",
+      "Sections",
+      "Projects",
+      "Technologies",
+      "Experience",
+      "Education",
+      "Contact",
+      "GitHub",
+      "Clear history",
+      "Permissions",
+      "Secrets"
+    ]
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "subtitle": "If you’d like to discuss software, infrastructure or DevOps, you can email me directly.",
+    "mail": "Send email"
+  }
+}

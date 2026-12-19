@@ -1,0 +1,260 @@
+{
+  "meta": "Portafolio de Franco Sergio Pereyra. Ingeniería de software, infraestructura, DevOps e inteligencia artificial local.",
+  "nav": [
+    "Inicio",
+    "Sobre mí",
+    "Experiencia",
+    "Proyectos",
+    "Stack",
+    "Formación",
+    "Laboratorio",
+    "Contacto"
+  ],
+  "ui": {
+    "skip": "Saltar al contenido",
+    "menu": "Menú",
+    "theme": "Cambiar tema",
+    "language": "Switch to English",
+    "cv": "Descargar CV",
+    "explore": "Explorar proyectos",
+    "details": "Ver proyecto",
+    "close": "Cerrar",
+    "code": "Repositorio",
+    "all": "Todos",
+    "technology": "Tecnología",
+    "empty": "No hay proyectos con esos filtros.",
+    "problem": "Problema",
+    "design": "Decisiones de diseño",
+    "result": "Resultados",
+    "related": "Trabajo relacionado",
+    "noRelated": "Sin proyectos o experiencias vinculadas en este portafolio.",
+    "exitMode": "Salir del modo",
+    "copy": "Copiar",
+    "copied": "Correo copiado",
+    "copyError": "Selecciona y copia la dirección de correo.",
+    "top": "Volver al inicio",
+    "location": "Almería, España",
+    "work": "Experiencia profesional",
+    "project": "Proyecto",
+    "school": "Formación",
+    "structure": "Arquitectura",
+    "selectNode": "Selecciona un componente para ver su función.",
+    "featured": "Proyecto destacado",
+    "links": "Enlaces profesionales",
+    "grade": "Nota final",
+    "achievements": [
+      "Exploraste los proyectos",
+      "Visitaste el laboratorio",
+      "Descubriste los secretos"
+    ]
+  },
+  "hero": {
+    "role": "Ingeniero de software",
+    "description": "Desarrollo software y automatizo la infraestructura que lo mantiene en marcha. Trabajo con aplicaciones, sistemas cloud e IA local.",
+    "specialties": [
+      "Ingeniería de software",
+      "Infraestructura",
+      "DevOps y automatización",
+      "Inteligencia artificial"
+    ],
+    "diagram": "Especialidades",
+    "nodes": [
+      "Software",
+      "Infraestructura",
+      "DevOps",
+      "IA local"
+    ],
+    "caption": "Del código a producción"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "body": "Soy graduado en Ingeniería Informática y Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR). Combino el desarrollo de aplicaciones con la administración de sistemas, la virtualización y la automatización de despliegues.",
+    "extra": "Me interesa construir sistemas fiables y reproducibles, desde una API REST hasta la infraestructura para servir modelos de lenguaje en local.",
+    "areas": [
+      "Desarrollo de software",
+      "Sistemas e infraestructura",
+      "Automatización e IA local"
+    ]
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "De la administración de sistemas a la infraestructura de IA.",
+    "items": [
+      {
+        "title": "MEDGAZ S.A.",
+        "role": "Becario · Departamento externo de IT",
+        "date": "Abr – jun 2026",
+        "summary": "Infraestructura de IA local y virtualización corporativa.",
+        "details": [
+          "Migré la inferencia de CPU con llama.cpp a GPU con vLLM y cuantificación AWQ-Marlin.",
+          "Amplié el clúster Proxmox VE con un servidor físico y máquinas Linux. Configuré el passthrough de una NVIDIA RTX 5080 mediante IOMMU.",
+          "Integré Microsoft 365 con los modelos locales mediante Microsoft Graph, Entra ID, MCP y Open WebUI para consultar y redactar correos con autenticación."
+        ]
+      },
+      {
+        "title": "BCC Eurovia PITA",
+        "role": "Becario · Departamento UNIX",
+        "date": "Mar – jun 2022",
+        "summary": "Administración de sistemas Linux y automatización con Ansible.",
+        "details": [
+          "Di soporte a servidores físicos y virtuales y participé en despliegues reproducibles con Ansible.",
+          "Realicé tareas de mantenimiento y colaboré en la gestión de tokens de autenticación."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proyectos de ingeniería",
+    "subtitle": "Aplicaciones, infraestructura y decisiones de arquitectura.",
+    "categories": [
+      "Full Stack",
+      "Infraestructura / DevOps",
+      "DevSecOps",
+      "Móvil"
+    ],
+    "items": [
+      {
+        "title": "AlmeríaRuta",
+        "summary": "Planificador de transporte público y rutas urbanas en Almería.",
+        "problem": "Encontrar itinerarios útiles cuando el viaje requiere varias líneas y transbordos.",
+        "design": "Cliente Flutter con MVVM, API REST en Flask y MySQL. El planificador admite transbordos y usa caché en memoria. Nginx sirve el backend mediante HTTPS.",
+        "status": "TFG · 2026",
+        "result": "Pruebas de carga con más de 10.000 solicitudes y criterios de calidad ISO/IEC 25010."
+      },
+      {
+        "title": "Infraestructura automatizada en AWS",
+        "summary": "Aprovisionamiento reproducible de servidores y servicios con Ansible.",
+        "problem": "Reducir la configuración manual y reproducir un despliegue web distribuido.",
+        "design": "Playbooks para aprovisionar EC2, redes, grupos de seguridad y servicios. Nginx distribuye tráfico entre dos servidores Apache, con MySQL y monitorización mediante Nagios.",
+        "status": "Proyecto final ASIR · 2022",
+        "result": "Gestión centralizada de configuración y despliegues repetibles."
+      },
+      {
+        "title": "Secure-it Platform",
+        "summary": "Plataforma web de gestión de TI con prácticas de seguridad y CI/CD.",
+        "problem": "Integrar la gestión de TI con prácticas de seguridad de aplicaciones.",
+        "design": "Cliente React, API Spring Boot, persistencia MySQL y despliegue con Docker y Nginx. El repositorio documenta prácticas basadas en OWASP.",
+        "status": "Código disponible"
+      },
+      {
+        "title": "Daymark",
+        "summary": "Organizador personal para Android con notas, rutinas y sesiones de concentración.",
+        "problem": "Reunir la planificación diaria y el registro personal en una aplicación que funcione sin conexión.",
+        "design": "Flutter y Dart con MVVM y persistencia local en SQLite. Incluye notas, calendario, diario, rutinas y temporizador de concentración.",
+        "status": "Código disponible"
+      },
+      {
+        "title": "OnlyTwo",
+        "summary": "Espacio privado para parejas con comunicación directa entre dispositivos.",
+        "problem": "Compartir mensajes y recuerdos desde Android sin depender de cuentas en la nube.",
+        "design": "Aplicación Flutter con almacenamiento local y sincronización incremental entre móviles mediante Bluetooth o Wi-Fi Direct.",
+        "status": "En desarrollo"
+      },
+      {
+        "title": "Gizmolandia",
+        "summary": "Lobby de juegos con perfiles, salas de chat y un entorno de programación.",
+        "problem": "Reunir juegos, interacción social y experimentación con código en un solo espacio.",
+        "design": "Frontend Angular, API REST Spring Boot y MySQL. Usa WebSocket para interacciones en tiempo real y un iframe aislado para las previsualizaciones de código.",
+        "status": "Código disponible"
+      }
+    ],
+    "architecture": [
+      [
+        "Equilibrador de carga",
+        "Distribuye las solicitudes entre dos servidores web Apache."
+      ],
+      [
+        "Servidores web",
+        "Dos instancias sirven las páginas detrás de Nginx y acceden a MySQL."
+      ],
+      [
+        "Base de datos",
+        "Centraliza los datos que utilizan los servidores web."
+      ],
+      [
+        "Automatización",
+        "Aprovisiona la infraestructura y configura los servicios mediante playbooks."
+      ],
+      [
+        "Monitorización",
+        "Supervisa la disponibilidad de los servidores y servicios."
+      ]
+    ]
+  },
+  "skills": {
+    "title": "Stack técnico",
+    "subtitle": "Selecciona una tecnología para ver dónde la he aplicado.",
+    "groups": [
+      "Frontend",
+      "Backend",
+      "Móvil",
+      "Infraestructura",
+      "DevOps",
+      "Bases de datos",
+      "IA local",
+      "Calidad y seguridad"
+    ]
+  },
+  "education": {
+    "title": "Formación",
+    "items": [
+      {
+        "title": "Grado en Ingeniería Informática",
+        "place": "Universidad de Almería",
+        "date": "2022 – 2026",
+        "summary": "Ingeniería de software, redes, sistemas operativos y arquitectura de computadores."
+      },
+      {
+        "title": "Técnico Superior en ASIR",
+        "place": "IES Celia Viñas",
+        "date": "2020 – 2022",
+        "summary": "Administración de sistemas, redes, bases de datos y alta disponibilidad."
+      }
+    ],
+    "languages": "Español nativo · Inglés B1 (Cambridge)"
+  },
+  "lab": {
+    "title": "Laboratorio interactivo",
+    "subtitle": "Experimenta con un pipeline de CI/CD y explora el portafolio desde una terminal virtual.",
+    "pipe": "Pipeline CI/CD",
+    "simulate": "Simulación en el navegador",
+    "start": "Ejecutar pipeline",
+    "running": "Pipeline en ejecución",
+    "done": "Pipeline completado",
+    "ready": "Pipeline listo",
+    "stages": [
+      "Compilación",
+      "Pruebas",
+      "Control de calidad",
+      "Despliegue"
+    ],
+    "terminal": "Terminal virtual",
+    "prompt": "Introduce un comando",
+    "welcome": "Escribe help para ver los comandos.",
+    "run": "Ejecutar",
+    "unknown": "Comando desconocido. Prueba help.",
+    "sudo": "Permiso denegado. Ni con café.",
+    "secret": "Has descubierto los secretos. Prueba el código Konami o pulsa cinco veces el logo.",
+    "party": "Modo fiesta",
+    "retro": "Modo retro",
+    "commands": [
+      "Lista de comandos",
+      "Perfil",
+      "Secciones",
+      "Proyectos",
+      "Tecnologías",
+      "Experiencia",
+      "Formación",
+      "Contacto",
+      "GitHub",
+      "Limpiar historial",
+      "Permisos",
+      "Secretos"
+    ]
+  },
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "Si quieres conversar sobre software, infraestructura o DevOps, puedes escribirme directamente.",
+    "mail": "Enviar correo"
+  }
+}

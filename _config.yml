@@ -1,9 +1,0 @@
-title: Franco Sergio Pereyra | Portfolio
-email: francopereyra.informatica@gmail.com
-description: Ingeniero Informático especializado en sistemas, infraestructura y cloud.
-baseurl: ""
-url: "https://fsp-1.github.io"
-github_username: FSP-1
-linkedin_username: franco-sergio-pereyra-aa6064246
-plugins:
-  - jekyll-feed
