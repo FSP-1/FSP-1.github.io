@@ -49,22 +49,16 @@
     ]
   },
   "hero": {
+    "headline": [
+      "Ingeniero de",
+      "software."
+    ],
+    "subtitle": "Infraestructura y automatización",
+    "boost": "Activar energía",
+    "sceneLoading": "Cargando escena 3D…",
+    "sceneUnavailable": "La escena 3D no pudo cargarse.",
     "role": "Ingeniero de software",
-    "description": "Desarrollo software y automatizo la infraestructura que lo mantiene en marcha. Trabajo con aplicaciones, sistemas cloud e IA local.",
-    "specialties": [
-      "Ingeniería de software",
-      "Infraestructura",
-      "DevOps y automatización",
-      "Inteligencia artificial"
-    ],
-    "diagram": "Especialidades",
-    "nodes": [
-      "Software",
-      "Infraestructura",
-      "DevOps",
-      "IA local"
-    ],
-    "caption": "Del código a producción"
+    "description": "Desarrollo software y automatizo la infraestructura que lo mantiene en marcha. Trabajo con aplicaciones, sistemas cloud e IA local."
   },
   "about": {
     "title": "Sobre mí",
@@ -214,6 +208,30 @@
     "languages": "Español nativo · Inglés B1 (Cambridge)"
   },
   "lab": {
+    "energyCore": {
+      "title": "Energy Core · Escena 3D",
+      "description": "Prueba del núcleo de energía renderizado en Godot. Requiere WebGL 2.",
+      "start": "Cargar escena 3D",
+      "stop": "Cerrar escena",
+      "loading": "Cargando Godot…",
+      "ready": "Escena lista",
+      "error": "La escena no terminó de cargar. Puedes cerrarla y volver a probar.",
+      "frameTitle": "Núcleo de energía 3D en Godot",
+      "awaiting": "Esperando telemetría…",
+      "energy": "Energía",
+      "status": "Estado del núcleo",
+      "fps": "FPS del motor",
+      "rotation": "Rotación",
+      "states": {
+        "NOMINAL": "Nominal",
+        "ACTIVE": "Activo",
+        "OVERLOAD": "Sobrecarga"
+      },
+      "boost": "Activar impulso",
+      "reset": "Reiniciar",
+      "hideHud": "Ocultar HUD de Godot",
+      "showHud": "Mostrar HUD de Godot"
+    },
     "title": "Laboratorio interactivo",
     "subtitle": "Experimenta con un pipeline de CI/CD y explora el portafolio desde una terminal virtual.",
     "pipe": "Pipeline CI/CD",

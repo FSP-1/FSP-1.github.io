@@ -49,22 +49,16 @@
     ]
   },
   "hero": {
-    "role": "Software Engineer",
-    "description": "I develop software and automate the infrastructure that keeps it running. My work spans applications, cloud systems and on-premises AI.",
-    "specialties": [
-      "Software Engineering",
-      "Infrastructure",
-      "DevOps & Automation",
-      "Artificial Intelligence"
-    ],
-    "diagram": "Specialties",
-    "nodes": [
+    "headline": [
       "Software",
-      "Infrastructure",
-      "DevOps",
-      "Local AI"
+      "Engineer."
     ],
-    "caption": "From code to production"
+    "subtitle": "Infrastructure & Automation",
+    "boost": "Activate energy",
+    "sceneLoading": "Loading 3D scene…",
+    "sceneUnavailable": "The 3D scene couldn’t load.",
+    "role": "Software Engineer",
+    "description": "I develop software and automate the infrastructure that keeps it running. My work spans applications, cloud systems and on-premises AI."
   },
   "about": {
     "title": "About me",
@@ -214,6 +208,30 @@
     "languages": "Native Spanish · English B1 (Cambridge)"
   },
   "lab": {
+    "energyCore": {
+      "title": "Energy Core · 3D scene",
+      "description": "Preview of the energy core rendered in Godot. Requires WebGL 2.",
+      "start": "Load 3D scene",
+      "stop": "Close scene",
+      "loading": "Loading Godot…",
+      "ready": "Scene ready",
+      "error": "The scene didn’t finish loading. Close it and try again.",
+      "frameTitle": "3D energy core in Godot",
+      "awaiting": "Waiting for telemetry…",
+      "energy": "Energy",
+      "status": "Reactor status",
+      "fps": "Engine FPS",
+      "rotation": "Rotation",
+      "states": {
+        "NOMINAL": "Nominal",
+        "ACTIVE": "Active",
+        "OVERLOAD": "Overload"
+      },
+      "boost": "Activate boost",
+      "reset": "Reset",
+      "hideHud": "Hide Godot HUD",
+      "showHud": "Show Godot HUD"
+    },
     "title": "Interactive lab",
     "subtitle": "Experiment with a CI/CD pipeline and explore the portfolio from a virtual terminal.",
     "pipe": "CI/CD Pipeline",

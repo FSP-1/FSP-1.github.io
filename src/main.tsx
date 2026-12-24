@@ -2,7 +2,8 @@ import { StrictMode, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowUp, Code2, Globe2, Menu, Moon, Sun, Trophy, X } from 'lucide-react'
 import { LazyMotion, MotionConfig } from 'motion/react'
-import { Hero } from './features/Hero'
+import PortfolioHero from './features/PortfolioHero'
+import SciFiCursor from './features/sci-fi-cursor/SciFiCursor'
 import { About, Contact, Education, Experience, Skills } from './features/Profile'
 import { Projects } from './features/Projects'
 import { Lab } from './features/Lab'
@@ -106,6 +107,7 @@ function App() {
   }
 
   return <MotionConfig reducedMotion="user"><LazyMotion features={loadMotionFeatures} strict>
+    <SciFiCursor />
     <a className="skip-link" href="#main">{copy.ui.skip}</a>
     <header className="site-header">
       <div className="header-inner shell">
@@ -126,7 +128,7 @@ function App() {
       <div className="progress" ref={progress} />
     </header>
     <main id="main" tabIndex={-1}>
-      <Hero copy={copy} language={language} />
+      <PortfolioHero copy={copy} language={language} />
       <About copy={copy} /><Experience copy={copy} />
       <Projects copy={copy} onExplore={() => unlock(0)} />
       <Skills copy={copy} related={related} /><Education copy={copy} />

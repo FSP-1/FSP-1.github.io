@@ -1,0 +1,36 @@
+.energy-core { overflow: hidden; margin-top: .95rem; }
+.energy-core__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .85rem;
+  padding: 1.18rem;
+}
+.energy-core__header h3 { display: flex; align-items: center; gap: .6rem; }
+.energy-core__header h3 svg { color: var(--accent); flex-shrink: 0; }
+.energy-core__header p { color: var(--muted); font-size: .84rem; margin-top: .32rem; }
+.energy-core__status { color: var(--muted); padding: .6rem 1.18rem; font-size: .84rem; border-top: 1px solid var(--stroke); }
+.energy-core__viewport {
+  display: block;
+  width: 100%;
+  height: clamp(270px, 52svh, 560px);
+  border: 0;
+  background: #101520;
+}
+.energy-core__controls, .energy-core__telemetry { display: flex; flex-wrap: wrap; gap: .6rem; padding: 1rem 1.18rem; }
+.energy-core__telemetry { padding-bottom: 0; }
+.energy-core__telemetry > div {
+  flex: 1 1 115px;
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+  background: var(--surface-deep);
+  padding: .65rem .75rem;
+}
+.energy-core__telemetry dt { color: var(--muted); font-size: .75rem; }
+.energy-core__telemetry dd { color: var(--text); font: 600 1rem/1.5 var(--mono); margin: 0; }
+.energy-core__telemetry progress { display: block; width: 100%; accent-color: var(--accent); }
+.energy-core__telemetry [data-status='NOMINAL'] { color: var(--green); }
+.energy-core__telemetry [data-status='ACTIVE'] { color: var(--blue); }
+.energy-core__telemetry [data-status='OVERLOAD'] { color: var(--accent); }

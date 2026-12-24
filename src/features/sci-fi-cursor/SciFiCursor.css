@@ -1,0 +1,68 @@
+.sci-fi-cursor-layer {
+  --cursor-color: #22d3ee;
+  --cursor-interactive-color: #fff;
+  position: fixed;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  z-index: 9999;
+}
+:root[data-theme='light'] .sci-fi-cursor-layer {
+  --cursor-color: #087da9;
+  --cursor-interactive-color: #56349d;
+}
+.sci-fi-cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  will-change: transform;
+  transition: opacity 150ms ease;
+}
+.sci-fi-cursor.is-visible { opacity: 1; }
+.sci-fi-cursor.is-interactive { --cursor-color: var(--cursor-interactive-color); }
+.sci-fi-cursor__ring {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  transform: translate(-50%, -50%);
+  transition: width 200ms ease, height 200ms ease;
+}
+.sci-fi-cursor.is-interactive .sci-fi-cursor__ring { width: 60px; height: 60px; }
+.sci-fi-cursor__rotor, .sci-fi-cursor__outer, .sci-fi-cursor__ticks { position: absolute; }
+.sci-fi-cursor__rotor {
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(var(--cursor-color) 0deg 65deg, transparent 65deg 90deg);
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+  animation: sci-fi-cursor-turn 8s linear infinite paused;
+}
+.sci-fi-cursor.is-visible .sci-fi-cursor__rotor { animation-play-state: running; }
+.sci-fi-cursor.is-interactive .sci-fi-cursor__rotor { animation-duration: 2s; }
+.sci-fi-cursor__outer {
+  inset: -6px;
+  border: 1px solid color-mix(in srgb, var(--cursor-color) 32%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--cursor-color) 27%, transparent);
+}
+.sci-fi-cursor__ticks {
+  inset: -10px;
+  background:
+    linear-gradient(var(--cursor-color), var(--cursor-color)) center top / 1px 5px no-repeat,
+    linear-gradient(var(--cursor-color), var(--cursor-color)) center bottom / 1px 5px no-repeat,
+    linear-gradient(var(--cursor-color), var(--cursor-color)) left center / 5px 1px no-repeat,
+    linear-gradient(var(--cursor-color), var(--cursor-color)) right center / 5px 1px no-repeat;
+}
+.sci-fi-cursor__ripple {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--cursor-color);
+  border-radius: 50%;
+  box-shadow: 0 0 15px color-mix(in srgb, var(--cursor-color) 46%, transparent);
+  opacity: 0;
+}
+@keyframes sci-fi-cursor-turn { to { rotate: 360deg; } }
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .sci-fi-cursor-layer { display: none; }
+}

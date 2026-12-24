@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Check, ChevronRight, Circle, GitBranch, Loader2, Play, TerminalSquare } from 'lucide-react'
 import { email, github, terminalOutput, type Copy } from '../domain'
 import { Section } from './ui'
+import EnergyCore from './energy-core/components/EnergyCore'
 
 function Pipeline({ copy }: { copy: Copy }) {
   const [step, setStep] = useState(-1)
@@ -73,5 +74,6 @@ function Terminal({ copy, onSecret }: { copy: Copy; onSecret: () => void }) {
 export function Lab({ copy, onSecret }: { copy: Copy; onSecret: () => void }) {
   return <Section id="laboratorio" title={copy.lab.title} subtitle={copy.lab.subtitle}>
     <div className="lab-grid"><Pipeline copy={copy} /><Terminal copy={copy} onSecret={onSecret} /></div>
+    <EnergyCore labels={copy.lab.energyCore} />
   </Section>
 }

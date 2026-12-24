@@ -2,8 +2,9 @@ import { expect, test } from '@playwright/test'
 
 test('language, theme, navigation and CV persist without horizontal overflow', async ({ page, request }) => {
   await page.goto('/')
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Franco Sergio Pereyra')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ingeniero de software.')
   await page.getByRole('button', { name: /Switch to English/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Software Engineer.')
   await page.getByRole('button', { name: 'Change theme' }).click()
 
   const menu = page.getByRole('button', { name: 'Menu' })
